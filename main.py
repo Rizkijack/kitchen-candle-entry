@@ -9,9 +9,9 @@ RECIPE = """Mahogany Teakwood-Inspired Candle (one 8 oz soy candle)
 
 Wax: 180 g soy container wax (464).
 Fragrance: 18 g total, a 10% load, my inspired-by blend of the public notes: 7 g mahogany, 5 g black teakwood, 4 g dark oak, 2 g frosted lavender.
-Wick: one CD-8 cotton wick, trimmed to 5 mm, in a wick tab.
+Wick: one CD-8 cotton wick for a 7 cm jar, trimmed to 5 mm, in a wick tab.
 
-1. Weigh everything on a kitchen scale; melt the wax in a double boiler to 80 °C.
+1. Weigh everything on a kitchen scale and clip a thermometer to the pot; melt the wax in a double boiler to 80 °C.
 2. Cool to 65 °C, then stir in the fragrance for 2 minutes, gently, without whipping in air.
 3. Pour at 60 °C into a clean, dry 8 oz (227 ml) jar, wick centered and held upright.
 4. Let it set 12 hours untouched, then trim the wick. Cure 7 days before the first burn.
